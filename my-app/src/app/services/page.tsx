@@ -50,7 +50,7 @@ export default function Services() {
             textShadow: '1px 1px 2px rgba(0, 0, 0, 0.8)',
             color: 'rgba(255, 255, 255, 0.95)'
           }}>
-            <span style={{display: 'block'}}>4つの事業分野で</span>
+            <span style={{display: 'block'}}>8つの事業分野で</span>
             <span style={{display: 'block'}}>総合的なソリューションを提供</span>
           </p>
         </div>
@@ -260,6 +260,206 @@ export default function Services() {
                 </div>
               </div>
             </div>
+
+            {/* 飲食店の経営 */}
+            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
+              <div style={{
+                position: 'absolute',
+                top: 0,
+                left: 0,
+                right: 0,
+                height: '250px',
+                zIndex: 1
+              }}>
+                <Image
+                  src="/images/飲食画像.jpeg"
+                  alt="飲食店の経営"
+                  fill
+                  style={{objectFit: 'cover'}}
+                />
+                <div style={{
+                  position: 'absolute',
+                  top: 0,
+                  left: 0,
+                  right: 0,
+                  bottom: 0,
+                  background: 'linear-gradient(to bottom, rgba(234, 88, 12, 0.8), rgba(234, 88, 12, 0.4))'
+                }} />
+              </div>
+              <div style={{
+                position: 'relative', 
+                zIndex: 2, 
+                paddingTop: '270px',
+                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.9))',
+                marginTop: '230px',
+                borderRadius: '20px 20px 0 0',
+                padding: '2.5rem'
+              }}>
+                <h3 style={{color: '#1a365d', fontWeight: '700', marginBottom: '1.5rem', fontSize: '1.5rem'}}>飲食店の経営</h3>
+                <p style={{color: '#2d3748', lineHeight: '1.8', marginBottom: '2rem'}}>
+                  豊富な経験とノウハウを活かし、多様な飲食店の企画・開発・運営を行います。
+                </p>
+                <div style={{marginBottom: '1.5rem'}}>
+                  <h4 style={{color: '#1a365d', fontWeight: '600', marginBottom: '0.5rem'}}>主なサービス</h4>
+                  <ul style={{color: '#2d3748', paddingLeft: '1rem'}}>
+                    <li>レストラン・カフェの企画・開発</li>
+                    <li>店舗運営・管理</li>
+                    <li>メニュー開発・食材調達</li>
+                    <li>スタッフ育成・教育</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* 飲食店の運営に関するコンサルティング */}
+            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
+              <div style={{
+                position: 'absolute',
+                top: 0,
+                left: 0,
+                right: 0,
+                height: '250px',
+                zIndex: 1
+              }}>
+                <Image
+                  src="/images/コンサル画像.jpeg"
+                  alt="飲食店の運営に関するコンサルティング"
+                  fill
+                  style={{objectFit: 'cover'}}
+                />
+                <div style={{
+                  position: 'absolute',
+                  top: 0,
+                  left: 0,
+                  right: 0,
+                  bottom: 0,
+                  background: 'linear-gradient(to bottom, rgba(220, 38, 127, 0.8), rgba(220, 38, 127, 0.4))'
+                }} />
+              </div>
+              <div style={{
+                position: 'relative', 
+                zIndex: 2, 
+                paddingTop: '270px',
+                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.9))',
+                marginTop: '230px',
+                borderRadius: '20px 20px 0 0',
+                padding: '2.5rem'
+              }}>
+                <h3 style={{color: '#1a365d', fontWeight: '700', marginBottom: '1.5rem', fontSize: '1.5rem'}}>飲食店の運営に関するコンサルティング</h3>
+                <p style={{color: '#2d3748', lineHeight: '1.8', marginBottom: '2rem'}}>
+                  飲食店経営の課題解決から売上向上まで、専門的なコンサルティングサービスを提供します。
+                </p>
+                <div style={{marginBottom: '1.5rem'}}>
+                  <h4 style={{color: '#1a365d', fontWeight: '600', marginBottom: '0.5rem'}}>主なサービス</h4>
+                  <ul style={{color: '#2d3748', paddingLeft: '1rem'}}>
+                    <li>経営改善・収益性向上コンサルティング</li>
+                    <li>メニュー戦略・価格設定支援</li>
+                    <li>店舗レイアウト・オペレーション改善</li>
+                    <li>財務分析・業績管理システム構築</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* フランチャイズシステムによる加盟店の募集及び加盟店の指導 */}
+            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
+              <div style={{
+                position: 'absolute',
+                top: 0,
+                left: 0,
+                right: 0,
+                height: '250px',
+                zIndex: 1
+              }}>
+                <Image
+                  src="/images/提案画像.jpeg"
+                  alt="フランチャイズシステムによる加盟店の募集及び加盟店の指導"
+                  fill
+                  style={{objectFit: 'cover'}}
+                />
+                <div style={{
+                  position: 'absolute',
+                  top: 0,
+                  left: 0,
+                  right: 0,
+                  bottom: 0,
+                  background: 'linear-gradient(to bottom, rgba(30, 64, 175, 0.8), rgba(30, 64, 175, 0.4))'
+                }} />
+              </div>
+              <div style={{
+                position: 'relative', 
+                zIndex: 2, 
+                paddingTop: '270px',
+                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.9))',
+                marginTop: '230px',
+                borderRadius: '20px 20px 0 0',
+                padding: '2.5rem'
+              }}>
+                <h3 style={{color: '#1a365d', fontWeight: '700', marginBottom: '1.5rem', fontSize: '1.5rem'}}>フランチャイズシステム</h3>
+                <p style={{color: '#2d3748', lineHeight: '1.8', marginBottom: '2rem'}}>
+                  成功実績のあるビジネスモデルを展開し、加盟店の成功をサポートします。
+                </p>
+                <div style={{marginBottom: '1.5rem'}}>
+                  <h4 style={{color: '#1a365d', fontWeight: '600', marginBottom: '0.5rem'}}>主なサービス</h4>
+                  <ul style={{color: '#2d3748', paddingLeft: '1rem'}}>
+                    <li>フランチャイズ加盟店の募集・選定</li>
+                    <li>開業支援・店舗設計サポート</li>
+                    <li>運営指導・継続的なサポート</li>
+                    <li>マニュアル作成・研修プログラム提供</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            {/* ウェブサイトの企画、制作、デザイン、運営及び保守 */}
+            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
+              <div style={{
+                position: 'absolute',
+                top: 0,
+                left: 0,
+                right: 0,
+                height: '250px',
+                zIndex: 1
+              }}>
+                <Image
+                  src="/images/コンサル画像②.jpeg"
+                  alt="ウェブサイトの企画、制作、デザイン、運営及び保守"
+                  fill
+                  style={{objectFit: 'cover'}}
+                />
+                <div style={{
+                  position: 'absolute',
+                  top: 0,
+                  left: 0,
+                  right: 0,
+                  bottom: 0,
+                  background: 'linear-gradient(to bottom, rgba(147, 51, 234, 0.8), rgba(147, 51, 234, 0.4))'
+                }} />
+              </div>
+              <div style={{
+                position: 'relative', 
+                zIndex: 2, 
+                paddingTop: '270px',
+                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.9))',
+                marginTop: '230px',
+                borderRadius: '20px 20px 0 0',
+                padding: '2.5rem'
+              }}>
+                <h3 style={{color: '#1a365d', fontWeight: '700', marginBottom: '1.5rem', fontSize: '1.5rem'}}>ウェブサイト制作・運営</h3>
+                <p style={{color: '#2d3748', lineHeight: '1.8', marginBottom: '2rem'}}>
+                  企画から運営・保守まで、ウェブサイトに関するトータルソリューションを提供します。
+                </p>
+                <div style={{marginBottom: '1.5rem'}}>
+                  <h4 style={{color: '#1a365d', fontWeight: '600', marginBottom: '0.5rem'}}>主なサービス</h4>
+                  <ul style={{color: '#2d3748', paddingLeft: '1rem'}}>
+                    <li>ウェブサイトの企画・戦略立案</li>
+                    <li>レスポンシブデザイン・UI/UX設計</li>
+                    <li>CMS構築・機能開発</li>
+                    <li>継続的な運営・保守・更新</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -328,7 +528,7 @@ export default function Services() {
                 lineHeight: '1.7',
                 textShadow: '1px 1px 2px rgba(0, 0, 0, 0.5)'
               }}>
-                4つの事業分野での豊富な経験により、
+                8つの事業分野での豊富な経験により、
                 お客様のあらゆるニーズに対応します。
               </p>
             </div>
