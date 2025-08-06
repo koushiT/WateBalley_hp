@@ -287,6 +287,166 @@ export default function Home() {
                 </p>
               </div>
             </div>
+
+            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
+              <div style={{
+                position: 'absolute',
+                top: 0,
+                left: 0,
+                right: 0,
+                height: '200px',
+                zIndex: 1
+              }}>
+                <Image
+                  src="/images/飲食画像.jpeg"
+                  alt="飲食店の経営"
+                  fill
+                  style={{objectFit: 'cover'}}
+                />
+                <div style={{
+                  position: 'absolute',
+                  top: 0,
+                  left: 0,
+                  right: 0,
+                  bottom: 0,
+                  background: 'linear-gradient(to bottom, rgba(234, 88, 12, 0.7), rgba(234, 88, 12, 0.3))'
+                }} />
+              </div>
+              <div style={{
+                position: 'relative', 
+                zIndex: 2, 
+                paddingTop: '220px',
+                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.85))',
+                marginTop: '180px',
+                borderRadius: '20px 20px 0 0',
+                padding: '2rem'
+              }}>
+                <h3 style={{color: '#1a365d', fontWeight: '700'}}>飲食店の経営</h3>
+                <p style={{color: '#2d3748', lineHeight: '1.7'}}>
+                  レストラン・カフェの企画・開発、店舗運営・管理
+                </p>
+              </div>
+            </div>
+
+            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
+              <div style={{
+                position: 'absolute',
+                top: 0,
+                left: 0,
+                right: 0,
+                height: '200px',
+                zIndex: 1
+              }}>
+                <Image
+                  src="/images/コンサル画像.jpeg"
+                  alt="飲食店コンサルティング"
+                  fill
+                  style={{objectFit: 'cover'}}
+                />
+                <div style={{
+                  position: 'absolute',
+                  top: 0,
+                  left: 0,
+                  right: 0,
+                  bottom: 0,
+                  background: 'linear-gradient(to bottom, rgba(220, 38, 127, 0.7), rgba(220, 38, 127, 0.3))'
+                }} />
+              </div>
+              <div style={{
+                position: 'relative', 
+                zIndex: 2, 
+                paddingTop: '220px',
+                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.85))',
+                marginTop: '180px',
+                borderRadius: '20px 20px 0 0',
+                padding: '2rem'
+              }}>
+                <h3 style={{color: '#1a365d', fontWeight: '700'}}>飲食店コンサルティング</h3>
+                <p style={{color: '#2d3748', lineHeight: '1.7'}}>
+                  経営改善・収益性向上、メニュー戦略・価格設定支援
+                </p>
+              </div>
+            </div>
+
+            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
+              <div style={{
+                position: 'absolute',
+                top: 0,
+                left: 0,
+                right: 0,
+                height: '200px',
+                zIndex: 1
+              }}>
+                <Image
+                  src="/images/提案画像.jpeg"
+                  alt="フランチャイズシステム"
+                  fill
+                  style={{objectFit: 'cover'}}
+                />
+                <div style={{
+                  position: 'absolute',
+                  top: 0,
+                  left: 0,
+                  right: 0,
+                  bottom: 0,
+                  background: 'linear-gradient(to bottom, rgba(30, 64, 175, 0.7), rgba(30, 64, 175, 0.3))'
+                }} />
+              </div>
+              <div style={{
+                position: 'relative', 
+                zIndex: 2, 
+                paddingTop: '220px',
+                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.85))',
+                marginTop: '180px',
+                borderRadius: '20px 20px 0 0',
+                padding: '2rem'
+              }}>
+                <h3 style={{color: '#1a365d', fontWeight: '700'}}>フランチャイズシステム</h3>
+                <p style={{color: '#2d3748', lineHeight: '1.7'}}>
+                  加盟店の募集・選定、開業支援・店舗設計サポート
+                </p>
+              </div>
+            </div>
+
+            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
+              <div style={{
+                position: 'absolute',
+                top: 0,
+                left: 0,
+                right: 0,
+                height: '200px',
+                zIndex: 1
+              }}>
+                <Image
+                  src="/images/コンサル画像②.jpeg"
+                  alt="ウェブサイト制作・運営"
+                  fill
+                  style={{objectFit: 'cover'}}
+                />
+                <div style={{
+                  position: 'absolute',
+                  top: 0,
+                  left: 0,
+                  right: 0,
+                  bottom: 0,
+                  background: 'linear-gradient(to bottom, rgba(147, 51, 234, 0.7), rgba(147, 51, 234, 0.3))'
+                }} />
+              </div>
+              <div style={{
+                position: 'relative', 
+                zIndex: 2, 
+                paddingTop: '220px',
+                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.85))',
+                marginTop: '180px',
+                borderRadius: '20px 20px 0 0',
+                padding: '2rem'
+              }}>
+                <h3 style={{color: '#1a365d', fontWeight: '700'}}>ウェブサイト制作・運営</h3>
+                <p style={{color: '#2d3748', lineHeight: '1.7'}}>
+                  企画から運営・保守まで、トータルソリューション
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -426,7 +586,9 @@ export default function Home() {
                 <span className="detail-label" style={{color: '#fbbf24'}}>事業内容</span>
                 <span className="detail-value" style={{color: 'white', textShadow: '1px 1px 2px rgba(0, 0, 0, 0.5)'}}>
                   ITソリューション、マーケティング・広告、<br />
-                  リユース・リサイクル、国際貿易
+                  リユース・リサイクル、国際貿易、<br />
+                  飲食店の経営、飲食店コンサルティング、<br />
+                  フランチャイズシステム、ウェブサイト制作・運営
                 </span>
               </div>
             </div>
