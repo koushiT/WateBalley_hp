@@ -127,324 +127,65 @@ export default function Home() {
       <section className="services">
         <div className="container">
           <h2 className="section-title">私たちの事業</h2>
-          <div className="services-grid">
-            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
-              <div style={{
-                position: 'absolute',
-                top: 0,
-                left: 0,
-                right: 0,
-                height: '200px',
-                zIndex: 1
+          <div style={{
+            maxWidth: '900px',
+            margin: '0 auto',
+            padding: '2rem'
+          }}>
+            <div style={{
+              background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(248, 250, 252, 0.9))',
+              borderRadius: '20px',
+              boxShadow: '0 10px 30px rgba(26, 54, 93, 0.1)',
+              backdropFilter: 'blur(10px)',
+              border: '1px solid rgba(255, 255, 255, 0.8)',
+              padding: '3rem 2.5rem',
+              textAlign: 'center'
+            }}>
+              <p style={{
+                fontSize: '1.2rem',
+                lineHeight: '1.8',
+                color: '#1a365d',
+                marginBottom: '2rem',
+                fontWeight: '600'
               }}>
-                <Image
-                  src="/images/開発ビジネス.jpeg"
-                  alt="ITソリューション事業"
-                  fill
-                  style={{objectFit: 'cover'}}
-                />
-                <div style={{
-                  position: 'absolute',
-                  top: 0,
-                  left: 0,
-                  right: 0,
-                  bottom: 0,
-                  background: 'linear-gradient(to bottom, rgba(26, 54, 93, 0.7), rgba(26, 54, 93, 0.3))'
-                }} />
-              </div>
-              <div style={{
-                position: 'relative', 
-                zIndex: 2, 
-                paddingTop: '220px',
-                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.85))',
-                marginTop: '180px',
-                borderRadius: '20px 20px 0 0',
-                padding: '2rem'
+                私たちは一つの分野にとどまることなく、お客様のあらゆるビジネスニーズに
+                お応えできるよう、8つの事業分野で幅広くサービスを提供しています。
+              </p>
+              
+              <p style={{
+                fontSize: '1.1rem',
+                lineHeight: '1.8',
+                color: '#2d3748',
+                marginBottom: '2rem'
               }}>
-                <h3 style={{color: '#1a365d', fontWeight: '700'}}>ITソリューション事業</h3>
-                <p style={{color: '#2d3748', lineHeight: '1.7'}}>
-                  インターネットを活用した情報提供サービス、デジタル通信システムの構築・運用
-                </p>
-              </div>
-            </div>
+                ITソリューションから飲食業、国際貿易まで、
+                多角的な事業展開でお客様の成功を総合的にサポートいたします。
+              </p>
 
-            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
               <div style={{
-                position: 'absolute',
-                top: 0,
-                left: 0,
-                right: 0,
-                height: '200px',
-                zIndex: 1
+                borderTop: '1px solid rgba(26, 54, 93, 0.1)',
+                paddingTop: '2rem',
+                marginTop: '2rem'
               }}>
-                <Image
-                  src="/images/リサイクルマーケティング.jpeg"
-                  alt="マーケティング・広告事業"
-                  fill
-                  style={{objectFit: 'cover'}}
-                />
-                <div style={{
-                  position: 'absolute',
-                  top: 0,
-                  left: 0,
-                  right: 0,
-                  bottom: 0,
-                  background: 'linear-gradient(to bottom, rgba(214, 158, 46, 0.7), rgba(214, 158, 46, 0.3))'
-                }} />
-              </div>
-              <div style={{
-                position: 'relative', 
-                zIndex: 2, 
-                paddingTop: '220px',
-                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.85))',
-                marginTop: '180px',
-                borderRadius: '20px 20px 0 0',
-                padding: '2rem'
-              }}>
-                <h3 style={{color: '#1a365d', fontWeight: '700'}}>マーケティング・広告事業</h3>
-                <p style={{color: '#2d3748', lineHeight: '1.7'}}>
-                  効果的な広告戦略の企画・実行、ブランディング支援
+                <p style={{
+                  fontSize: '1rem',
+                  lineHeight: '1.8',
+                  color: '#4a5568',
+                  marginBottom: '3rem'
+                }}>
+                  具体的には、インターネットを活用した情報提供サービスやデジタル通信システムの構築、
+                  効果的な広告戦略の企画・実行、中古品の適正な査定・販売、
+                  商品の輸出入業務、レストラン・カフェの企画・開発から経営改善コンサルティング、
+                  フランチャイズシステムの構築、ウェブサイトの制作・運営まで、
+                  幅広い領域でお客様のビジネス成長をサポートしています。
                 </p>
               </div>
-            </div>
 
-            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
               <div style={{
-                position: 'absolute',
-                top: 0,
-                left: 0,
-                right: 0,
-                height: '200px',
-                zIndex: 1
+                display: 'flex',
+                justifyContent: 'center'
               }}>
-                <Image
-                  src="/images/リサイクル環境.jpeg"
-                  alt="リユース・リサイクル事業"
-                  fill
-                  style={{objectFit: 'cover'}}
-                />
-                <div style={{
-                  position: 'absolute',
-                  top: 0,
-                  left: 0,
-                  right: 0,
-                  bottom: 0,
-                  background: 'linear-gradient(to bottom, rgba(56, 161, 105, 0.7), rgba(56, 161, 105, 0.3))'
-                }} />
-              </div>
-              <div style={{
-                position: 'relative', 
-                zIndex: 2, 
-                paddingTop: '220px',
-                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.85))',
-                marginTop: '180px',
-                borderRadius: '20px 20px 0 0',
-                padding: '2rem'
-              }}>
-                <h3 style={{color: '#1a365d', fontWeight: '700'}}>リユース・リサイクル事業</h3>
-                <p style={{color: '#2d3748', lineHeight: '1.7'}}>
-                  中古品の適正な査定・販売、持続可能な循環型ビジネス
-                </p>
-              </div>
-            </div>
-
-            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
-              <div style={{
-                position: 'absolute',
-                top: 0,
-                left: 0,
-                right: 0,
-                height: '200px',
-                zIndex: 1
-              }}>
-                <Image
-                  src="/images/グローバル物流.jpeg"
-                  alt="国際貿易事業"
-                  fill
-                  style={{objectFit: 'cover'}}
-                />
-                <div style={{
-                  position: 'absolute',
-                  top: 0,
-                  left: 0,
-                  right: 0,
-                  bottom: 0,
-                  background: 'linear-gradient(to bottom, rgba(102, 126, 234, 0.7), rgba(102, 126, 234, 0.3))'
-                }} />
-              </div>
-              <div style={{
-                position: 'relative', 
-                zIndex: 2, 
-                paddingTop: '220px',
-                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.85))',
-                marginTop: '180px',
-                borderRadius: '20px 20px 0 0',
-                padding: '2rem'
-              }}>
-                <h3 style={{color: '#1a365d', fontWeight: '700'}}>国際貿易事業</h3>
-                <p style={{color: '#2d3748', lineHeight: '1.7'}}>
-                  商品の輸出入業務、グローバルな商品販売
-                </p>
-              </div>
-            </div>
-
-            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
-              <div style={{
-                position: 'absolute',
-                top: 0,
-                left: 0,
-                right: 0,
-                height: '200px',
-                zIndex: 1
-              }}>
-                <Image
-                  src="/images/飲食画像.jpeg"
-                  alt="飲食店の経営"
-                  fill
-                  style={{objectFit: 'cover'}}
-                />
-                <div style={{
-                  position: 'absolute',
-                  top: 0,
-                  left: 0,
-                  right: 0,
-                  bottom: 0,
-                  background: 'linear-gradient(to bottom, rgba(234, 88, 12, 0.7), rgba(234, 88, 12, 0.3))'
-                }} />
-              </div>
-              <div style={{
-                position: 'relative', 
-                zIndex: 2, 
-                paddingTop: '220px',
-                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.85))',
-                marginTop: '180px',
-                borderRadius: '20px 20px 0 0',
-                padding: '2rem'
-              }}>
-                <h3 style={{color: '#1a365d', fontWeight: '700'}}>飲食店の経営</h3>
-                <p style={{color: '#2d3748', lineHeight: '1.7'}}>
-                  レストラン・カフェの企画・開発、店舗運営・管理
-                </p>
-              </div>
-            </div>
-
-            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
-              <div style={{
-                position: 'absolute',
-                top: 0,
-                left: 0,
-                right: 0,
-                height: '200px',
-                zIndex: 1
-              }}>
-                <Image
-                  src="/images/コンサル画像.jpeg"
-                  alt="飲食店コンサルティング"
-                  fill
-                  style={{objectFit: 'cover'}}
-                />
-                <div style={{
-                  position: 'absolute',
-                  top: 0,
-                  left: 0,
-                  right: 0,
-                  bottom: 0,
-                  background: 'linear-gradient(to bottom, rgba(220, 38, 127, 0.7), rgba(220, 38, 127, 0.3))'
-                }} />
-              </div>
-              <div style={{
-                position: 'relative', 
-                zIndex: 2, 
-                paddingTop: '220px',
-                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.85))',
-                marginTop: '180px',
-                borderRadius: '20px 20px 0 0',
-                padding: '2rem'
-              }}>
-                <h3 style={{color: '#1a365d', fontWeight: '700'}}>飲食店コンサルティング</h3>
-                <p style={{color: '#2d3748', lineHeight: '1.7'}}>
-                  経営改善・収益性向上、メニュー戦略・価格設定支援
-                </p>
-              </div>
-            </div>
-
-            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
-              <div style={{
-                position: 'absolute',
-                top: 0,
-                left: 0,
-                right: 0,
-                height: '200px',
-                zIndex: 1
-              }}>
-                <Image
-                  src="/images/提案画像.jpeg"
-                  alt="フランチャイズシステム"
-                  fill
-                  style={{objectFit: 'cover'}}
-                />
-                <div style={{
-                  position: 'absolute',
-                  top: 0,
-                  left: 0,
-                  right: 0,
-                  bottom: 0,
-                  background: 'linear-gradient(to bottom, rgba(30, 64, 175, 0.7), rgba(30, 64, 175, 0.3))'
-                }} />
-              </div>
-              <div style={{
-                position: 'relative', 
-                zIndex: 2, 
-                paddingTop: '220px',
-                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.85))',
-                marginTop: '180px',
-                borderRadius: '20px 20px 0 0',
-                padding: '2rem'
-              }}>
-                <h3 style={{color: '#1a365d', fontWeight: '700'}}>フランチャイズシステム</h3>
-                <p style={{color: '#2d3748', lineHeight: '1.7'}}>
-                  加盟店の募集・選定、開業支援・店舗設計サポート
-                </p>
-              </div>
-            </div>
-
-            <div className="service-card" style={{position: 'relative', overflow: 'hidden'}}>
-              <div style={{
-                position: 'absolute',
-                top: 0,
-                left: 0,
-                right: 0,
-                height: '200px',
-                zIndex: 1
-              }}>
-                <Image
-                  src="/images/コンサル画像②.jpeg"
-                  alt="ウェブサイト制作・運営"
-                  fill
-                  style={{objectFit: 'cover'}}
-                />
-                <div style={{
-                  position: 'absolute',
-                  top: 0,
-                  left: 0,
-                  right: 0,
-                  bottom: 0,
-                  background: 'linear-gradient(to bottom, rgba(147, 51, 234, 0.7), rgba(147, 51, 234, 0.3))'
-                }} />
-              </div>
-              <div style={{
-                position: 'relative', 
-                zIndex: 2, 
-                paddingTop: '220px',
-                background: 'linear-gradient(to top, rgba(255, 255, 255, 0.98), rgba(255, 255, 255, 0.85))',
-                marginTop: '180px',
-                borderRadius: '20px 20px 0 0',
-                padding: '2rem'
-              }}>
-                <h3 style={{color: '#1a365d', fontWeight: '700'}}>ウェブサイト制作・運営</h3>
-                <p style={{color: '#2d3748', lineHeight: '1.7'}}>
-                  企画から運営・保守まで、トータルソリューション
-                </p>
+                <Link href="/services" className="btn-primary">事業内容を詳しく見る</Link>
               </div>
             </div>
           </div>
